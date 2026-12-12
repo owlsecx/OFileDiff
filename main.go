@@ -35,7 +35,7 @@ const TAGLINE = "Text · Binary · Directory Diff & Unified Patch"
 
 const SUBLINE = "Myers/Patience · Moved · Semantic · 3-Way Merge · Patch · Snapshot · HTML"
 
-const VERSION = "1.1"
+const VERSION = "1.0"
 
 const AUTHOR = "khaled.s.haddad"
 
